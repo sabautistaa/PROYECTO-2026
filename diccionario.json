@@ -1,0 +1,869 @@
+
+{
+  "animales": [
+    {
+      "espanol": "Perro",
+      "tikuna": "Airu",
+      "tipo": "doméstico",
+      "imagen": "imagen/perro.jpg",
+      "audio_en": "Audios/perro.mp3"
+    },
+    {
+      "espanol": "Loro",
+      "tikuna": "Weru",
+      "tipo": "doméstico",
+      "imagen": "imagen/loro.jpg",
+      "audio_en": "Audios/loro.mp3"
+    },
+    {
+      "espanol": "Danta",
+      "tikuna": "Weru",
+      "tipo": "doméstico",
+      "imagen": "imagen/danta.jpg",
+      "audio_en": "Audios/danta.mp3"
+    },
+    {
+      "espanol": "Venao",
+      "tikuna": "Weru",
+      "tipo": "doméstico",
+      "imagen": "imagen/venao.jpg",
+      "audio_en": "Audios/venao.mp3"
+    },
+    {
+      "espanol": "Cerillo",
+      "tikuna": "Weru",
+      "tipo": "doméstico",
+      "imagen": "imagen/cerillo.jpg",
+      "audio_en": "Audios/venao.mp3"
+    },
+    {
+      "espanol": "Wangana",
+      "tikuna": "Weru",
+      "tipo": "doméstico",
+      "imagen": "imagen/wangana.jpg",
+      "audio_en": "Audios/wangana.mp3"
+    },
+    {
+      "espanol": "Boruga",
+      "tikuna": "Weru",
+      "tipo": "doméstico",
+      "imagen": "imagen/boruga.jpg",
+      "audio_en": "Audios/boruga.mp3"
+    },
+    {
+      "espanol": "Tigre",
+      "tikuna": "Weru",
+      "tipo": "doméstico",
+      "imagen": "imagen/tigre.jpg",
+      "audio_en": "Audios/tigre.mp3"
+    },
+    {"espanol": "Picaflor",
+      "tikuna": "Muri",
+      "tipo": "doméstico",
+      "imagen": "imagen/picaflor.jpg",
+      "audio_en": "Audios/picaflor.mp3"
+    },
+    {"espanol": "Paujil",
+      "tikuna": "Paiyu",
+      "tipo": "doméstico",
+      "imagen": "imagen/paujil.jpg",
+      "audio_en": "Audios/paujil.mp3"
+    },
+    {"espanol": "Panguana",
+      "tikuna": "Nguga",
+      "tipo": "doméstico",
+      "imagen": "imagen/panguana.jpg",
+      "audio_en": "Audios/panguana .mp3"
+    },
+    {"espanol": "Guacamayo",
+      "tikuna": "Ngou",
+      "tipo": "doméstico",
+      "imagen": "imagen/guacamayo.jpg",
+      "audio_en": "Audios/guacamayo .mp3"
+    },
+    {"espanol": "Garza",
+      "tikuna": "Kowa",
+      "tipo": "doméstico",
+      "imagen": "imagen/garza.jpg",
+      "audio_en": "Audios/garza .mp3"
+    },
+    {"espanol": "Arrendajo",
+      "tikuna": "Kaure",
+      "tipo": "doméstico",
+      "imagen": "imagen/arrendajo.jpg",
+      "audio_en": "Audios/arrendajo.mp3"
+    },
+    {"espanol": "Tucan",
+      "tikuna": "Nguruku",
+      "tipo": "doméstico",
+      "imagen": "imagen/tucan.jpg",
+      "audio_en": "Audios/tucan.mp3"
+    },
+    {"espanol": "Gallina",
+      "tikuna": "Ota",
+      "tipo": "doméstico",
+      "imagen": "imagen/gallina.jpg",
+      "audio_en": "Audios/gallina.mp3"
+    
+    },
+    {"espanol": "Boruga",
+      "tikuna": "Ota",
+      "tipo": "doméstico",
+      "imagen": "imagen/boruga.jpg",
+      "audio_en": "proyecto/Audios/boruga.mp3"
+    
+    }
+    
+],
+
+"animales_acuaticos": [
+   
+    {
+      "espanol": "Torí",
+      "tikuna": "Taricaya",
+      "tipo": "acuatico",
+      "imagen": "imagen/taricaya.jpg",
+      "audio_en": "audios_animales_acuaticos/tori_es.wav"
+    },
+    {
+      "tikuna": "Ngiri",
+      "espanol": "Caiman de cabeza roja",
+      "tipo": "acuatico",
+      "imagen": "imagen/caiman cabeza roja.jpg",
+      "audio_en": "audios_animales_acuaticos/ngiri_es.wav"
+    },
+   
+    {
+      "tikuna": "Kóya",
+      "espanol": "Caiman negro",
+      "tipo": "acuatico",
+      "imagen": "imagen/caiman negro.jpg",
+      "audio_en": "audios_animales_acuaticos/koya_es.wav"
+    },
+    {
+      "tikuna": "Omacha",
+      "espanol": "Bufeo o delfin rosado",
+      "tipo": "acuatico",
+      "imagen": "imagen/Bufeo.jpg",
+      "audio_en": "audios_animales_acuaticos/omacha_es.wav"
+    },
+   
+    {"espanol": "Pescado",
+      "tikuna": "Choni",
+      "tipo": "acuatico",
+      "imagen": "imagen/pirarucu.jpg",
+      "audio_en": "audios/cat.wav"
+    
+    }
+    
+],
+
+
+"frutas": [
+   
+    {
+      "espanol": "Guayaba",
+      "tikuna": "Oracha",
+      "imagen": "imagen/guayaba.jpg",
+      "audio_en": "Audios/Guayaba.mp3"
+    },
+    {
+      "espanol": "Papaya",
+      "tikuna": "Papaya",
+      "imagen": "imagen/papaya.jpg",
+      "audio_en": "Audios/papaya.mp3"
+    },
+    {
+      "espanol": "Limon",
+      "tikuna": "Irumawa",
+      "imagen": "imagen/limon.jpg",
+      "audio_en": "Audios/limon.mp3"
+    },
+    {
+      "espanol": "Lulo",
+      "tikuna": "Bere",
+      "imagen": "imagen/lulo.jpg",
+      "audio_en": "Audios/lulo.mp3"
+    },
+    {
+      "espanol": "Zapote",
+      "tikuna": "Otere",
+      "imagen": "imagen/zapote.jpg",
+      "audio_en": "Audios/zapote.mp3"
+    },
+    {
+      "espanol": "Azai",
+      "tikuna": "Waira",
+      "imagen": "imagen/azai.jpg",
+      "audio_en": "Audios/azai.mp3"
+    },
+    {
+      "espanol": "Macambo",
+      "tikuna": "Ngu",
+      "imagen": "imagen/macambo.jpg",
+      "audio_en": "Audios/macambo.mp3"
+    },
+    {
+      "espanol": "Caña",
+      "tikuna": "Dene",
+      "imagen": "imagen/caña.jpg",
+      "audio_en": "Audios/caña.mp3"
+    },
+    {
+      "espanol": "Granadilla",
+      "tikuna": "Bora",
+      "imagen": "imagen/granadilla.jpg",
+      "audio_en": "Audios/granadilla.mp3"
+    },
+    {
+      "espanol": "Piña",
+      "tikuna": "Chinu",
+      "imagen": "imagen/piña.jpg",
+      "audio_en": "Audios/piña .mp3"
+    },
+    {
+      "espanol": "Uva",
+      "tikuna": "Chia",
+      "imagen": "imagen/uva.jpg",
+      "audio_en": "Audios/uva.mp3"
+    },
+    {
+      "espanol": "Sandilla",
+      "tikuna": "Worachia",
+      "imagen": "imagen/sandilla.jpg",
+      "audio_en": "Audios/sandilla.mp3"
+    },
+    {
+      "espanol": "Copoazu",
+      "tikuna": "Kupu",
+      "imagen": "imagen/copuazu.jpg",
+      "audio_en": "Audios/copuazu.mp3"
+    },
+    {
+      "espanol": "Caimo",
+      "tikuna": "Tau",
+      "imagen": "imagen/caimo.jpg",
+      "audio_en": "Audios/caimo.mp3"
+    }
+],
+
+
+"Presentación": [
+   
+    {
+      "espanol": "Numae pa profesor",
+      "tikuna": "Mi nombre es",
+      "imagen": "imagen/mi nombre es.jpg",
+      "audio_en": "Audios/mi nombre es.mp3"
+    },
+    {
+      "espanol": "Chauka̰rü",
+      "tikuna": "Mi clan es",
+      "imagen": "imagen/mi clan es.jpg",
+      "audio_en": "Audios/mi clan es.mp3"
+    },
+    {
+      "espanol": "Chomarü",
+      "tikuna": "soy de la comunidad de",
+      "imagen": "imagen/soy de la comunidad.jpg",
+      "audio_en": "Audios/soy de la comunidad de.mp3"
+    },
+    {
+      "espanol": "Tupana kuetü weme",
+      "tikuna": "Dios te bendiga",
+      "imagen": "imagen/Dios te bendiga.jpg",
+      "audio_en": "Audios/Dios te bendiga .mp3"
+    },
+    {
+      "espanol": "Moeǘchi",
+      "tikuna": "Gracias",
+      "imagen": "imagen/gracias.jpg",
+      "audio_en": "Audios/gracias .mp3"
+    }
+],
+
+"Canciones": [
+   
+    {
+      "tikuna": "Pawüakü",
+      "espanol": "La arañita",
+      "tipo": "cancion tradicional",
+      "letra": [
+        "Pawüakü, pawüakü",
+        "Toónewá ta inagü, toónewa ta inagü",
+        "Ngema, ngema kururú",
+        "Tüna wekuchi.",
+        "Troo, troo, troo."
+      ]
+    },
+    {
+      "tikuna": "Orawe",
+      "espanol": "La cucaracha",
+      "tipo": "cancion tradicional",
+      "letra": [
+        "Tauakü marü ni ũ. (tp)",
+            "Era nüna tau, nüna tau",
+            "Wia napara, nama ni ũ."
+        
+      ]
+    },
+    {
+      "tikuna": "Woka",
+      "espanol": "La vaca",
+      "tipo": "cancion tradicional",
+      "letra": [
+        "Ngema tani woka (tp)",
+            "Ñókü kuna ngo̰ (tp)",
+            "Muu, muu, muu."
+      ]
+    }
+],
+
+"saludos": [
+   
+    {
+      "tikuna": "Numae pa mama", 
+      "espanol": "Buenos dias mamá ",
+      "categoria": "saludo",
+      "imagen": "imagen/buenos dias mamá.jpg",
+      "audio_en": "Audios/buenos días  mamá.mp3"
+    },
+    {
+      "tikuna": "Nuama pa mama",
+      "espanol": "Hasta luego mamá ",
+      "categoria": "despedida",
+      "imagen": "Audios/hasta luego mamá.jpg",
+      "audio_en": "Audios/hasta luego mama.mp3"
+    },
+    {
+      "tikuna": "Numae pa papa",
+      "espanol": "Buenos dias papá",
+      "categoria": "saludo",
+      "imagen": "imagen/buenos dias papá.jpg",
+      "audio_en": "Audios/buenos días papá .mp3"
+    },
+    {
+      "tikuna": "Nuama pa papa",
+      "espanol": "Hasta luego  papá",
+      "categoria": "despedida",
+      "imagen": "imagen/hasta luego papá.jpg",
+      "audio_en": "imagen/hasta luego papá.mp3"
+    },
+    {
+      "tikuna": "Numae pa o̰i",
+      "espanol": "Buenos dias abuela",
+      "categoria": "saludo",
+      "imagen": "imagen/buenos dias abuela.jpg",
+      "audio_en": "Audios/buenos días abuelo.mp3"
+    },
+    {
+      "tikuna": "Nuama pa o̰i",
+      "espanol": "buenos dias abuelo",
+      "categoria": "saludo",
+      "imagen": "imagen/buenos dias abuelo.jpg",
+      "audio_en": "Audios/buenos días abuelo.mp3"
+    },
+    {
+      "tikuna": "Nuama pa o̰i",
+      "espanol": "hasta luego abuela",
+      "categoria": "despedida",
+      "imagen": "imagen/hasta luego abuela.jpg",
+      "audio_en": "Audios/hasta luego abuelo.mp3"
+    },
+    {
+      "tikuna": "Numae pa chauéne",
+      "espanol": "Buenos dias hermano",
+      "categoria": "saludo",
+      "imagen": "imagen/buenos dias hermano.jpg",
+      "audio_en": "Audios/buenos días hermano.mp3"
+    },
+    {
+      "tikuna": "Nuama pa chauéne",
+      "espanol": "Hasta luego hermano",
+      "categoria": "despedida",
+      "imagen": "imagen/hasta luego hermano.jpg",
+      "audio_en": "Audios/hasta luego hermano .mp3"
+    },
+    {
+      "tikuna": "Numae pa chauéya",
+      "espanol": "Buenos dias hermana",
+      "categoria": "saludo",
+      "imagen": "imagen/buenos dias hermana.jpg",
+      "audio_en": "Audios/buenos días hermana.mp3"
+    },
+    {
+      "tikuna": "Nuama pa chaueya",
+      "espanol": "Hasta luego hermana",
+      "categoria": "despedida",
+      "imagen": "imagen/hasta luego hermana.jpg",
+      "audio_en": "Audios/hasta luego hermana .mp3"
+    }
+
+],
+
+"Funcionarios publico": [
+   
+    {
+      "tikuna": "Numae pa kuraka", 
+      "espanol": "Buenos dias curaca",
+      "categoria": "saludo",
+      "audio_tikuna": "audios/rojo.wav",
+      "audio_en": "audios/red.wav"
+    },
+    {
+      "tikuna": "Nuama pa kuraka",
+      "espanol": "Hasta luego curaca ",
+      "categoria": "despedida",
+      "audio_tikuna": "audios/azul.wav",
+      "audio_en": "audios/blue.wav"
+    },
+    {
+      "tikuna": "Numae pa purichia",
+      "espanol": "Buenos dias policia",
+      "categoria": "saludo",
+      "audio_tikuna": "audios/verde.wav",
+      "audio_en": "audios/green.wav"
+    },
+    {
+      "tikuna": "Nuama pa purichia",
+      "espanol": "Hasta luego policia",
+      "categoria": "despedida",
+      "audio_tikuna": "audios/verde.wav",
+      "audio_en": "audios/green.wav"
+    },
+    {
+      "tikuna": "Numae pa churara",
+      "espanol": "Buenos dias soldado",
+      "categoria": "saludo",
+      "audio_tikuna": "audios/verde.wav",
+      "audio_en": "audios/green.wav"
+    },
+    {
+      "tikuna": "Nuama pa churara",
+      "espanol": "Hasta luego soldado",
+      "categoria": "despedida",
+      "audio_es": "audios/verde.wav",
+      "audio_en": "audios/green.wav"
+    },
+    {
+      "tikuna": "Numae pa profechuru (nguétaeruü̃)",
+      "espanol": "Buenos dias profesor",
+      "categoria": "saludo",
+      "audio_tikuna": "audios/verde.wav",
+      "audio_en": "audios/green.wav"
+    },
+    {
+      "tikuna": "Nuama pa profechuru (nguétaeruü̃)",
+      "espanol": "Hasta luego profesor",
+      "categoria": "despedida",
+      "audio_tikuna": "audios/verde.wav",
+      "audio_en": "audios/green.wav"
+    },
+    {
+      "tikuna": "Numa epa aẽgakü ",
+      "espanol": "Buenos dias presidente, gobernador, alcalde",
+      "categoria": "saludo",
+      "audio_tikuna": "audios/verde.wav",
+      "audio_en": "audios/green.wav"
+    }
+],
+
+"Partes_del_cuerpo": [
+   
+    {
+      "tikuna": "Nayae",
+      "espanol": "cabello",
+      "imagen": "imagen/cabello.jpg",
+      "audio_en": "Audios/cabello.mp3"
+    },
+    {
+      "tikuna": "Naerú",
+      "espanol": "cabeza",
+      "imagen": "imagen/cabeza.jpg",
+      "audio_en": "Audios/cabeza.mp3"
+    },
+    {
+      "tikuna": "Konü",
+      "espanol": "Lengua",
+      "imagen": "imagen/lengua.jpg",
+      "audio_en":"Audios/lengua.mp3"
+    },
+    {
+      "tikuna": "Nabera",
+      "espanol": "Labio",
+      "imagen": "imagen/labios.jpg",
+      "audio_en": "Audios/labio.mp3"
+    },
+    {
+      "tikuna": "Naraü̃",
+      "espanol": "Nariz",
+      "imagen": "imagen/nariz.jpg",
+      "audio_en": "Audios/nariz.mp3"
+    },
+    {
+      "tikuna": "Naetü",
+      "espanol": "Ojo",
+      "imagen": "imagen/ojos.jpg",
+      "audio_en": "Audios/ojo.mp3"
+    },
+    {
+      "tikuna": "Nachiẽ",
+      "espanol": "oreja",
+      "imagen": "imagen/oido.jpg",
+      "audio_en": "Audios/oreja.mp3"
+    },
+    {
+      "tikuna": "Nachinaẽtü",
+      "espanol": "Pestaña",
+      "imagen": "imagen/pestañas.jpg",
+      "audio_en": "Audios/pestaña.mp3"
+    },
+    {
+      "tikuna": "Nanaa",
+      "espanol": "Garganta",
+      "imagen": "imagen/garganta.jpg",
+      "audio_en": "Audios/garganta.mp3"
+    },
+    {
+      "tikuna": "Nachipakṵre",
+      "espanol": "Cuello",
+      "imagen": "imagen/cuello.jpg",
+      "audio_en": "Audios/cuello.mp3"
+    },
+    {
+      "tikuna": "Naatü",
+      "espanol": "Hombro",
+      "imagen": "imagen/hombro.jpg",
+      "audio_en": "Audios/hombro.mp3"
+    },
+    {
+      "tikuna": "Napeküü",
+      "espanol": "Codo",
+      "imagen": "imagen/codo.jpg",
+      "audio_en": "Audios/codo .mp3"
+    },
+    {
+      "tikuna": "Nchaküü",
+      "espanol": "Brazo",
+      "audio_tikuna": "audios_cuerpo/brazo_tikuna.wav",
+      "audio_en": "audios_cuerpo/brazo_es.wav"
+    },
+    {
+      "tikuna": "Nchaküü",
+      "espanol": "Brazo",
+      "imagen": "imagen/brazo.jpg",
+      "audio_en": "audios_cuerpo/brazo_es.wav"
+    },
+    {
+      "tikuna": "Nchaküü",
+      "espanol": "Brazo",
+      "audio_tikuna": "audios_cuerpo/brazo_tikuna.wav",
+      "audio_en": "Audios/brazo.mp3"
+    },
+    {
+      "tikuna": "Naã́petüna̰a",
+      "espanol": "Ombligo",
+      "audio_tikuna": "audios_cuerpo/ombligo_tikuna.wav",
+      "audio_en": "audios_cuerpo/ombligo_es.wav"
+    },
+    {
+      "tikuna": "Na̰me",
+      "espanol": "Mano",
+      "audio_tikuna": "audios_cuerpo/mano_tikuna.wav",
+      "audio_en": "audios_cuerpo/mano_es.wav"
+    },
+    {
+      "tikuna": "Napatü",
+      "espanol": "uñas",
+      "audio_tikuna": "audios_cuerpo/unias_tikuna.wav",
+      "audio_en": "audios_cuerpo/unias_es.wav"
+    },
+    {
+      "tikuna": "Nakawḛ",
+      "espanol": "Espalda",
+      "audio_tikuna": "audios_cuerpo/espalda_tikuna.wav",
+      "audio_en": "audios_cuerpo/espalda_es.wav"
+    },
+    {
+      "tikuna": "Nácharaü̃",
+      "espanol": "Barriga",
+      "audio_tikuna": "audios_cuerpo/barriga_tikuna.wav",
+      "audio_en": "audios_cuerpo/barriga_es.wav"
+    },
+    {
+      "tikuna": "Na̰a",
+      "espanol": "Boca",
+      "audio_tikuna": "audios_cuerpo/boca_tikuna.wav",
+      "audio_en": "audios_cuerpo/boca_es.wav"
+    },
+    {
+      "tikuna": "Napüta",
+      "espanol": "Diente",
+      "audio_tikuna": "audios_cuerpo/diente_tikuna.wav",
+      "audio_en": "audios_cuerpo/diente_es.wav"
+    },
+    {
+      "tikuna": "Nàga",
+      "espanol": "Costilla",
+      "audio_tikuna": "audios_cuerpo/costilla_tikuna.wav",
+      "audio_en": "audios_cuerpo/costilla_es.wav"
+    },
+    {
+      "tikuna": "Natarṵ̈ü",
+      "espanol": "Nalga",
+      "audio_tikuna": "audios_cuerpo/nalga_tikuna.wav",
+      "audio_en": "audios_cuerpo/nalga_es.wav"
+    },
+    {
+      "tikuna": "Naãpṵ̈ü",
+      "espanol": "Rodilla",
+      "audio_tikuna": "audios_cuerpo/rodilla_tikuna.wav",
+      "audio_en": "audios_cuerpo/rodilla_es.wav"
+    },
+    {
+      "tikuna": "Nákutü",
+      "espanol": "Pie",
+      "audio_tikuna": "audios_cuerpo/pie_tikuna.wav",
+      "audio_en": "audios_cuerpo/pie_es.wav"
+    },
+    {
+      "tikuna": "Nachinékutü",
+      "espanol": "Talón",
+      "audio_tikuna": "audios_cuerpo/talon_tikuna.wav",
+      "audio_en": "audios_cuerpo/talon_es.wav"
+    },
+    {
+      "tikuna": "Naniü̃",
+      "espanol": "Senos",
+      "audio_tikuna": "audios_cuerpo/senos_tikuna.wav",
+      "audio_en": "audios_cuerpo/senos_es.wav"
+    },
+    {
+      "tikuna": "Náchane",
+      "espanol": "Pene",
+      "audio_tikuna": "audios_cuerpo/pene_tikuna.wav",
+      "audio_en": "audios_cuerpo/pene_es.wav"
+    },
+    {
+      "tikuna": "Naremü",
+      "espanol": "Pecho",
+      "audio_tikuna": "audios_cuerpo/pecho_tikuna.wav",
+      "audio_en": "audios_cuerpo/pecho_es.wav"
+    },
+    {
+      "tikuna": "Námetanümḛe",
+      "espanol": "Dedos",
+      "audio_tikuna": "audios_cuerpo/dedos_tikuna.wav",
+      "audio_en": "audios_cuerpo/dedos_es.wav"
+    },
+    {
+      "tikuna": "O̰ta",
+      "espanol": "Cerebro",
+      "audio_tikuna": "audios_cuerpo/cerebro_tikuna.wav",
+      "audio_en": "audios_cuerpo/cerebro_es.wav"
+    },
+    {
+      "tikuna": "Náchipatü",
+      "espanol": "planta del pie",
+      "audio_tikuna": "audios_cuerpo/planta_pie_tikuna.wav",
+      "audio_en": "audios_cuerpo/planta_pie_es.wav"
+    }
+    
+],
+
+"Instrumentos_pesca": [
+   
+    {
+      "espanol": "Canoa",
+      "tikuna": "ngué",
+      "audio_en": "Audios/canoa.mp3"
+    },
+    {
+      "espanol": "Flecha",
+      "tikuna": "Chṵchi",
+      "audio_en": "Audios/flecha.mp3"
+    },
+    {
+      "espanol": "Anzuelo",
+      "tikuna": "Po̰wa",
+      "audio_en": "Audios/anzuelo.mp3"
+    },
+    {
+      "espanol": "Arpon",
+      "tikuna": "Arapuũ",
+      "audio_en": "Audios/arpon.mp3"
+    },
+    {
+      "espanol": "Bolantin",
+      "tikuna": "pówa akúnane",
+      "audio_en": "Audios/bolantin.mp3"
+    },
+    {
+      "espanol": "Tarraya",
+      "tikuna": "Tarapa",
+      "audio_en": "Audios/tarraya.mp3"
+    }
+],
+
+"Direcciones": [
+   
+    {
+      "tikuna": "Daṵnawa",
+      "espanol": "Arriba",
+      "audio_tikuna": "audios_direcciones/arriba_tikuna.wav",
+      "audio_en": "audios_direcciones/arriba_es.wav"
+    },
+    {
+      "tikuna": "Ñatiwá",
+      "espanol": "Abajo",
+      "audio_tikuna": "audios_direcciones/abajo_tikuna.wav",
+      "audio_en": "audios_direcciones/abajo_es.wav"
+    },
+    {
+      "tikuna": "Düétüwa",
+      "espanol": "Afuera",
+      "audio_tikuna": "audios_direcciones/afuera_tikuna.wav",
+      "audio_en": "audios_direcciones/afuera_es.wav"
+    },
+    {
+      "tikuna": "Aḭepewá",
+      "espanol": "Adentro",
+      "audio_tikuna": "audios_direcciones/adentro_tikuna.wav",
+      "audio_en": "audios_direcciones/adentro_es.wav"
+    },
+    {
+      "tikuna": "Towéwa",
+      "espanol": "Izquierda",
+      "audio_tikuna": "audios_direcciones/izquierda_tikuna.wav",
+      "audio_en": "audios_direcciones/izquierda_es.wav"
+    },
+    {
+      "tikuna": "Tügünewá",
+      "espanol": "Derecha",
+      "audio_tikuna": "audios_direcciones/derecha_tikuna.wav",
+      "audio_en": "audios_direcciones/derecha_es.wav"
+    },
+    {
+      "tikuna": "Naküwawágü",
+      "espanol": "A los lados",
+      "audio_tikuna": "audios_direcciones/lados_tikuna.wav",
+      "audio_en": "audios_direcciones/lados_es.wav"
+    },
+    {
+      "tikuna": "Naka̰wewá",
+      "espanol": "Atras o en la espalda",
+      "audio_tikuna": "audios_direcciones/izquierda_tikuna.wav",
+      "audio_en": "audios_direcciones/izquierda_es.wav"
+    },
+    {
+      "tikuna": "Napḛewá",
+      "espanol": "Adelante o al alfrente",
+      "audio_tikuna": "audios_direcciones/izquierda_tikuna.wav",
+      "audio_en": "audios_direcciones/izquierda_es.wav"
+    }
+    
+],
+
+"Numeros": [
+   
+    {
+      "numero": "1",
+      "tikuna": "wii (wia, wüi)",
+      "espanol": "uno",
+      "imagen": "imagen/uno.jpg",
+      "audio_en": "Audios/uno.mp3"
+    },
+    {
+      "numero": "2",
+      "tikuna": "tare",
+      "espanol": "dos",
+      "imagen": "imagen/dos.jpg",
+      "audio_en": "Audios/dos.mp3"
+    },
+    {
+      "numero": "3",
+      "tikuna": "tomepṵ̈",
+      "espanol": "tres",
+      "imagen": "imagen/tres.jpg",
+      "audio_en": "Audios/tres.mp3"
+    },
+    {
+      "numero": "4",
+      "tikuna": "agümükü",
+      "espanol": "cuatro",
+      "imagen": "imagen/cuatro.jpg",
+      "audio_en": "Audios/cuatro .mp3"
+    },
+    {
+      "numero": "5",
+      "tikuna": "wiímepü",
+      "espanol": "cinco",
+      "imagen": "imagen/cinco.jpg",
+      "audio_en": "Audios/cinco.mp3"
+    },
+    {
+      "numero": "6",
+      "tikuna": "naimḛwaarü wii",
+      "espanol": "seis",
+      "imagen": "imagen/seis.jpg",
+      "audio_en": "Audios/seis.mp3"
+    },
+    {
+      "numero": "7",
+      "tikuna": "Naimewaarü tare",
+      "espanol": "siete",
+      "imagen": "imagen/siete.jpg",
+      "audio_en": "Audios/siete.mp3"
+    },
+    {
+      "numero": "8",
+      "tikuna": "Naimewaarü tomepṵ̈",
+      "espanol": "ocho",
+      "imagen": "imagen/ocho.jpg",
+      "audio_en": "Audios/ocho.mp3"
+    },
+    {
+      "numero": "9",
+      "tikuna": "Naimewaarü agümükü",
+      "espanol": "nueve",
+      "imagen": "imagen/nueve.jpg",
+      "audio_en": "Audios/nueve.mp3"
+    },
+    {
+      "numero": "10",
+      "tikuna": "Gumepṵ̈",
+      "espanol": "diez",
+      "imagen": "imagen/diez.jpg",
+      "audio_en": "Audios/diez.mp3"
+    }
+  
+],
+
+"colores": [
+    {
+      "espanol": "Rojo",
+      "tikuna": "Dau",
+      "imagen": "imagen/rojo.jpg",
+      "audio_en": "Audios/rojo.mp3"
+    },
+    {
+      "espanol": "Azul",
+      "tikuna": "Yaurane",
+      "imagen": "imagen/azul.jpg",
+      "audio_en": "Audios/azul.mp3"
+    },
+    {
+      "espanol": "Verde",
+      "tikuna": "Yau",
+      "imagen": "imagen/verde.jpg",
+      "audio_en": "Audios/verde.mp3"
+    },
+    {
+      "espanol": "Amarillo",
+      "tikuna": "Dee",
+      "imagen": "imagen/amarillo.jpg",
+      "audio_en": "Audios/amarillo.mp3"
+    }
+]}
+
+
